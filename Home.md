@@ -3,7 +3,7 @@
 vad har du gjort idag?
 Idag har jag börjat göra hemsidan i kod och blev klar med min frontpage. Jag han bara börja göra startsidan i kod och ska fortsätta på det under lovet.
 
-Vad gick bra?
+#### Vad gick bra?
 Jag fick ett bra flyt i början och så blev jag nöjd med min frontpage på mobilen.
 
 Vad gick mindre bra?
