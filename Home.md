@@ -1,7 +1,7 @@
 2018-12-20
 
 vad har du gjort idag?
-Idag har jag börjat göra hemsidan i kod och blev klar med min frontpage. \
+Idag har jag börjat göra hemsidan i kod och blev klar med min frontpage.  
 Jag hann bara börja göra startsidan i kod och ska fortsätta på det under lovet.
 
 #### Vad gick bra?
