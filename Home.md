@@ -1,21 +1,27 @@
 2018-12-20
 
 vad har du gjort idag?
+
 Idag har jag börjat göra hemsidan i kod och blev klar med min frontpage. Jag han bara börja göra startsidan i kod och ska fortsätta på det under lovet.
 
 Vad gick bra?
+
 Jag fick ett bra flyt i början och så blev jag nöjd med min frontpage på mobilen.
 
 Vad gick mindre bra?
+
 Jag han inte med lika mycket som jag borde ha gjort eftersom jag var lite lat under lektionen och måste förbättra det till efter lovet.
 
 2018-12-06
 
 Vad har du gjort idag?
+
 Idag har jag skissat min grundidé för hemsidan med alla funktioner jag kommit på hittills. Jag har också skapat min mappstruktur och ska börja nästa gång.
 
 Vad gick bra?
+
 Jag kom på en ide utan för mycket problem och fick ett bra flyt.
 
 Vad gick mindre bra?
+
 Inget gick dåligt idag men en sak som jag tror kommer bli ett litet problem är att kunna skapa sorterings funktionen på hemsidan. 
