@@ -1,3 +1,13 @@
+2019-01-10
+#### vad har du gjort idag? 
+Idag har jag blivit klar med grunddesignen på min frontpage men bestämde mig för att ändra utseendet från det jag planerade för mobile eftersom jag tyckte ändringen blev mer anpassande.
+
+#### Vad gick bra?    
+Idag hade jag någorlunda arbetshastighet och så fick jag en ny och bättre ide över hur jag ska designa till skillnad från planeringen. 
+
+#### Vad gick mindre bra?  
+Det gick lite segt att arbeta idag som jag vill förbättra eftersom jag inte hinner med det jag vill hinna med.
+
 2018-12-20
 
 #### vad har du gjort idag?   
