@@ -1,3 +1,13 @@
+2019-01-24
+#### vad har du gjort idag? 
+Idag blev jag klar med min första Javascript funktion där jag transition:ar in en navigation bar med min knapp. Jag har också kommit halvvägs med designen på front-pagen. Jag fixade griden för main i frontpagen och hur strukturen ska vara i den.
+
+#### Vad gick bra?  
+Jag lyckades med min javacript funktion och kände att jag i princip är klar med frontpagen och kan gå vidare till mina andra saker.
+
+#### Vad gick mindre bra? 
+Jag fastnade på några saker och skulle velat hinna med mer men ska försöka få mycket mer gjort nästa gång.
+
 2019-01-10
 #### vad har du gjort idag? 
 Idag har jag blivit klar med grunddesignen på min frontpage men bestämde mig för att ändra utseendet från det jag planerade för mobile eftersom jag tyckte ändringen blev mer anpassande.
